@@ -44,8 +44,6 @@ ln -s motorized-roller-blinds/libraries/ ~/Arduino/libraries/motorized-roller-bl
 
 ## Сборка устройства
 
-### Чтобы контроллер смог определить максимально допустимое верхнее положение шторы, необходимо 
-
 
 ## Настройка шторы
 
