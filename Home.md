@@ -39,7 +39,7 @@ ln -s motorized-roller-blinds/libraries/ ~/Arduino/libraries/motorized-roller-bl
 Для перевода контроллера в режим прошивки, надо будет замкнуть пины `flash` и `reset` на `gnd`.
 Чтобы упростить эту процедуру, рекомендую разместить кнопки на макетной плате:
 
-[[https://github.com/godovik/motorized-roller-blinds/blob/master/docs/flash-schema.png|alt=flash-schema]]
+[[https://github.com/godovik/motorized-roller-blinds/blob/master/docs/img/flash-schema.png|alt=flash-schema]]
 
 
 ## Сборка устройства
@@ -48,7 +48,21 @@ ln -s motorized-roller-blinds/libraries/ ~/Arduino/libraries/motorized-roller-bl
 ## Настройка шторы
 
 ### Подключение к WiFi
+1. После подключения питания, контроллер попытается подключиться к сети WiFi. Если ему это не удается, он переключается в режим точки доступа. Для подключения к ней откройте настройки WiFi на устройстве, обновите список сетей и подключитесь к сети `Roller Blind`.
 
+2. После успешного поключения перейдите в GyverHub и обновите список устройств. В списке доступных устройств появится новое:
+[[https://github.com/godovik/motorized-roller-blinds/blob/master/docs/img/new-device.png|alt=new-device]]
+
+3. Перейдите на страницу устройства. Откройте меню устройства и выберите `Настройки WiFi`
+[[https://github.com/godovik/motorized-roller-blinds/blob/master/docs/img/main-page.png|alt=main-page]]
+[[https://github.com/godovik/motorized-roller-blinds/blob/master/docs/img/main-menu.png|alt=main-menu]]
+
+4. Введите данные для подключения к вашему WiFi и нажмите `Подключиться`
+[[https://github.com/godovik/motorized-roller-blinds/blob/master/docs/img/wifi-settings.png|alt=wifi-settings]]
+
+Контроллер запомнит настройки, перезагрузится и попытается подключиться к WiFi
+
+### Калибровка шторы
 
 
 ## Подключение электропривода к умному дому Yandex
