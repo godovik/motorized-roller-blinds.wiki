@@ -38,7 +38,7 @@ ln -s motorized-roller-blinds/libraries/ ~/Arduino/libraries/motorized-roller-bl
 Для перевода контроллера в режим прошивки, надо будет замкнуть пины `flash` и `reset` на `gnd`.
 Чтобы упростить эту процедуру, рекомендую разместить кнопки на макетной плате:
 
-[[https://github.com/godovik/motorized-roller-blinds/blob/master/docs/flash-schema.jpg|alt=flash-schema]]
+[[https://github.com/godovik/motorized-roller-blinds/blob/master/docs/flash-schema.png|alt=flash-schema]]
 
 
 ## Сборка устройства
