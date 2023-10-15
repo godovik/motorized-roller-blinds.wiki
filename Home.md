@@ -37,7 +37,8 @@ ln -s motorized-roller-blinds/libraries/ ~/Arduino/libraries/motorized-roller-bl
 **Важно!** Пин `rx` на контроллере надо соединять с пином `tx` на конвертере, а пин `tx` с `rx`.
 Для перевода контроллера в режим прошивки, надо будет замкнуть пины `flash` и `reset` на `gnd`.
 Чтобы упростить эту процедуру, рекомендую разместить кнопки на макетной плате:
-![flash-schema](/docs/flash-schema.jpg)
+
+![flash-schema](https://github.com/godovik/motorized-roller-blinds/blob/master/docs/flash-schema.jpg?raw=true)
 
 
 ## Сборка устройства
